@@ -132,6 +132,11 @@ public class ExtensionTemplate extends MusicPlayerExtension {
     /**
      * Allows the extension to supply a custom Visualizer for full-screen
      * visualization of tracks.
+     * <p>
+     * Note that as of MusicPlayer 5.0, visualizers should override the
+     * {@code renderFrame(VisualizerContext)} method; see {@link VisualizerTemplate}
+     * for an example of the 5.0 render contract.
+     * </p>
      *
      * @return A List of Visualizer instances. Might be empty.
      */
